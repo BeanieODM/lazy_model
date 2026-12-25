@@ -1,3 +1,5 @@
+> **Deprecated: lazy-model is no longer maintained. Lazy parsing is built into Beanie from 2.3.**
+
 # Lazy parsing for Pydantic models
 
 This library provides a lazy interface for parsing objects from dictionaries. During the parsing, it saves the raw data inside the object and parses each field on demand.
